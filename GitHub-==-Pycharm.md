@@ -13,8 +13,7 @@
 11. Kuriame naują Python failą => main.py
 12. Rašome kodą => print("Hello World") ir spaudžiame => run
 11. Surandame nuorodą VCS
-12. Toliau surandame joje =. Create Git Repository ... mus nukreipia į projekto katalogą, kuris yra lokalus ir spaudžiame => open
---- Dabar mums reikės susieti lokalų Repository su Github
+12. Toliau surandame joje =. Create Git Repository ... mus nukreipia į projekto katalogą, kuris yra lokalus ir spaudžiame => open . Dabar mums reikės susieti lokalų Repository su Github
 -------> Grįžtame į GitHub
 13. Einame į projekto puslapį ir spaudžiame ant => Code
 14.
