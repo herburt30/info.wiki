@@ -5,7 +5,7 @@
 4. Įrašome => Repository name
 5. Renkamės => Public
 6. Toliau dedame žymeklius ant Add a README file ir Add .gitignore 
-7. Spaudžiame =. Creating repository
+7. Spaudžiame => Creating repository
 -------> Grįžtame į Pycharm
 8. Kuriame naują projektą => New project
 9. Nurodome => Location
