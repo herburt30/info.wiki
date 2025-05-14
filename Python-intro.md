@@ -16,6 +16,8 @@
 
 8. Python programavimo turi didelį kiekį išorinių bibliotekų, kaip grafinio atvaizdavimo Kivy, Tkinter ir pan. arba svetainių kūrimo bibliotekos Flask, Django.
 
+9. Python programavimo kalba turi ir trūkumą. Ji palyginus su kitomis kalbomis yra lėtesnė komandų atžvilgiu. Todėl kūriniams, kuriems reikalingas greitis, kaip žaidimai, Python keičiamas į kitas kalbas
+
 9. Pirmoji programa, kurią rašo kiekvienas programuotojas, yra Hello, World programa, kur išspausdina terminale šią frazę. Padarykime tą patį:
 
 print("Hello, World")
