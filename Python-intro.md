@@ -12,3 +12,8 @@
 
 print("Hello, World")
 
+-----> Sveikiname atvykus į Python
+
+7. Python turi daugybę įrankių, kuriais jau galite naudotis. Šiandien apžvelgsime operatorius. Operatoriai yra instrukcijos skirtos nurodyti Python interpretatoriui, ką daryti su pateiktais elementais(kintamaisiais ar duomenimis įrašytais programos tekste). Gera analogija yra operacijos, kurias atliekate su skaičiuotuvu - + (sudėtis), - (atimtis), * (daugyba), / (dalyba), % (modulis arba likutis), ** (eksponensija arba pakėlimas laipsniu) ir // (padalijimas iš apačios arba sveikoji liekana) 
+
+
