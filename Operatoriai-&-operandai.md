@@ -5,15 +5,19 @@
 3. Pasitreniruojame operatorius
 
 10 + 10
+
 20
 
 10 - 5
+
 5
 
 10 % 3
+
 1
 
 20 // 4
+
 5
 
 4. Norėdami išeiti suvedame => quit()
