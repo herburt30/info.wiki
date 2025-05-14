@@ -28,7 +28,9 @@ https://www.jetbrains.com/pycharm/download/other.html
 
 12. Spaudžiame => File => Settings ir pasirenkame pirmiausia =. Appearance . Tačiau pačioje pradžioje viską rekomenduojama palikti pagal Default
 
-13. Toliau naudingos komandos. Pasirašome:
+13. Susidiegiame reikiamus Plugins - Rainbow Brackets (padaro spalvotus skliaustelius). Paprašo perkrauti. Spaudžiame => Restart . Jei nereikalingas šis Plugin, tai nieko nedarome
+
+14. Toliau naudingos komandos. Pasirašome:
 
 print('Labas pasauli')
 print('Hello world')
@@ -70,6 +72,4 @@ b = 3
 c = a == b
 print(c)
 
-Susidiegiame Plugins:
-- Rainbow Brackets (padaro spalvotus skliaustelius)
-
+--- Pradžiai gero naudojimosi ---
