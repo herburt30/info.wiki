@@ -66,4 +66,4 @@ my-name = "Asta"    # klaida – minusas neleidžiamas
 for = 5                 # klaida – "for" yra Python raktažodis
 name surname = "..."  # klaida – tarpai draudžiami
 
-
+10. Kintamasis operatorius ir 
