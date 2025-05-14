@@ -2,7 +2,9 @@
 
 2. Pasirinkite apačioje konsolės (IDE) terminalo ženkliuką ir lauke parašykite Python arba jei neveikia Python3. Spaudžiame enter
 
-3. Pasitreniruojame operatorius
+3. 2 + 2 => operandas yra 2, operatorius yra +
+
+4. Pasitreniruojame operatorius
 
 10 + 10
 
@@ -20,27 +22,24 @@
 
 5
 
-4. Norėdami išeiti suvedame => quit()
+5. Norėdami išeiti suvedame => quit()
 
-5. Norėdami išvalyti terminalo lauką, suvedame => clear
+6. Norėdami išvalyti terminalo lauką, suvedame => clear
 
-6. Norėdami paleisti failą ne per konsolę, o per terminalą, suvedame => python failo_pavadinimas.py
+7. Norėdami paleisti failą ne per konsolę, o per terminalą, suvedame => python failo_pavadinimas.py
 
-7. Komentarų rašymas:
+8. Komentarų rašymas:
 
 --- # => naudojamas nedideliems komentarams rašyti
 --- /* ... */ => naudojamas didesniems komentarams rašyti
 
-8. Kintamųjų rašymas
+9. Kintamųjų rašymas. Pirmiausia rašomas kintamasis ir po to priskiriame jo reikšmė. Pvz. Age = 54
 
 Galima >>> 
 
 --- Pradėti raide (a–z, A–Z) arba pabraukimu (_)
-
 --- Naudoti skaičius, bet ne pradžioje
-
 --- Tik raidės, skaičiai ir _ (jokių tarpų ar simbolių)
-
 --- Python skiria didžiąsias ir mažąsias raides
 
 Pavyzdys =>
@@ -65,6 +64,6 @@ Pavyzdys =>
 1name = "Jonas"       # klaida – prasideda skaičiumi
 my-name = "Asta"    # klaida – minusas neleidžiamas
 for = 5                 # klaida – "for" yra Python raktažodis
-name surname = "..." # klaida – tarpai draudžiami
+name surname = "..."  # klaida – tarpai draudžiami
 
 
