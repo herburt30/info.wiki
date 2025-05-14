@@ -33,7 +33,9 @@ https://www.jetbrains.com/pycharm/download/other.html
 print('Labas pasauli')
 print('Hello world')
 
-Pasižymime priekyje prieš norimą eilutę ir spaudžiame ctrl + D ir gauname atkartojimą kodo
+14. Reikalingi klavišai
+
+--- Pasižymime priekyje prieš norimą eilutę ir spaudžiame ctrl + D ir gauname atkartojimą kodo
 
 print('Labas pasauli')
 print('Labas pasauli')
@@ -42,12 +44,12 @@ print('Labas pasauli')
 print('Labas pasauli')
 print('Hello world')
 
-Jei norime atšaukti komandas spaudžiame => ctrl + Z
+--- Jei norime atšaukti komandas spaudžiame => ctrl + Z
 
 print('Labas pasauli')
 print('Hello world')
 
-Jei norime pasižymėti kelias kodo eilutes, kur norime pridėti, ištrinti ar pakeisti, spaudžiame alt klavišą ir su žymekliu pasižymime ką norime keisti
+--- Jei norime pasižymėti kelias kodo eilutes, kur norime pridėti, ištrinti ar pakeisti, spaudžiame alt klavišą ir su žymekliu pasižymime ką norime keisti
 
 print('Labas pasauli')
 print('Hello world')
@@ -61,7 +63,7 @@ print('Hi')
 print('Hi')
 print('Hi')
 
-Naudojame debug. Pasižymime kodo dalis ir prasitestuojame
+--- Naudojame debug. Pasižymime kodo dalis ir prasitestuojame
 
 a = 4
 b = 3
