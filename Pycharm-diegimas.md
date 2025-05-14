@@ -28,7 +28,10 @@ https://www.jetbrains.com/pycharm/download/other.html
 
 12. Spaudžiame => File => Settings ir pasirenkame pirmiausia =. Appearance . Tačiau pačioje pradžioje viską rekomenduojama palikti pagal Default
 
-13. Susidiegiame reikiamus Plugins - Rainbow Brackets (padaro spalvotus skliaustelius). Paprašo perkrauti. Spaudžiame => Restart . Jei nereikalingas šis Plugin, tai nieko nedarome
+13. Susidiegiame reikiamus Plugins:
+
+--- Rainbow Brackets (padaro spalvotus skliaustelius). Paprašo perkrauti. Spaudžiame => Restart . Jei nereikalingas šis Plugin, tai nieko nedarome
+--- Atom Material Icons (pakeičia ikonėlių dizainą)
 
 14. Toliau naudingos komandos. Pasirašome:
 
@@ -71,5 +74,9 @@ a = 4
 b = 3
 c = a == b
 print(c)
+
+--- naudojame kodo paleidimo kombinaciją => ctrl + shift + f10
+
+--- kombinacija => ctrl + alt +s => atidaro SETTINGS
 
 --- Pradžiai gero naudojimosi ---
