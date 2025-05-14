@@ -2,7 +2,7 @@
 
 2. Pasirinkite apačioje konsolės (IDE) terminalo ženkliuką ir lauke parašykite Python arba jei neveikia Python3. Spaudžiame enter
 
-3. 2 + 2 => operandas yra 2, operatorius yra +
+3.  2 + 2 => operandas yra 2, operatorius yra + . Operandas yra elementas, kuriam priskiriamas operatorius.
 
 4. Pasitreniruojame operatorius
 
@@ -54,16 +54,24 @@ two_hundred = 100
 Negalima >>>
 
 --- Negalima pradėti skaičiumi
-
 --- Negalima naudoti tarpų ar specialių simbolių (pvz., !, -, @)
-
 --- Negalima naudoti Python rezervuotų žodžių (pvz., class, if, def, for, True ir pan.)
 
 Pavyzdys =>
 
-1name = "Jonas"       # klaida – prasideda skaičiumi
-my-name = "Asta"    # klaida – minusas neleidžiamas
-for = 5                 # klaida – "for" yra Python raktažodis
-name surname = "..."  # klaida – tarpai draudžiami
+1name = "Jonas" # klaida – prasideda skaičiumi
+my-name = "Asta" # klaida – minusas neleidžiamas
+for = 5  # klaida – "for" yra Python raktažodis
+name surname = "..." # klaida – tarpai draudžiami
 
-10. Kintamasis operatorius ir 
+10. Kodą kurį sudaro - kintamasis + operatorius + reikšmė, išskaidžius vadinami tokenais:
+
+pvz. x = 1
+
+Tokenai yra:
+
+x => kintamasis
++ => operatorius
+1 => reikšmė
+
+11. turint kodą => x = 1 tarp tokenų tarpai nesvarbūs, tačiau rekomenduotina, kad būtų po vieną
