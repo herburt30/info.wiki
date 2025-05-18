@@ -12,13 +12,9 @@ print(suma)
 Tarkime, kad turime tokį sąrašą:
 skaiciai = [2, 4, 6]
 
-1 žingsnis: suma = 0
-Sukuriamas kintamasis suma, jam priskiriama pradinė reikšmė 0.
+1 žingsnis: suma = 0. Sukuriamas kintamasis suma, jam priskiriama pradinė reikšmė 0. Tai reikšmė, kurioje kaupsime bendrą sumą.
 
-Tai reikšmė, kurioje kaupsime bendrą sumą.
-
-2 žingsnis: for elem in skaiciai
-Pradedame ciklą, kuris pereis per kiekvieną skaiciai sąrašo elementą.
+2 žingsnis: for elem in skaiciai. Pradedame ciklą, kuris pereis per kiekvieną skaiciai sąrašo elementą.
 
 Kiekvieną kartą elem reikšmė bus atitinkamas sąrašo skaičius.
 
@@ -55,10 +51,6 @@ Rezultatas: 1200
 Apibendrinimas
 Šis kodas:
 
-Pradeda nuo suma = 0
-
-Prie jos prideda kiekvieną sąrašo elementą padaugintą iš 100
+Pradeda nuo suma = 0. Prie jos prideda kiekvieną sąrašo elementą padaugintą iš 100
 
 Galiausiai išveda bendrą sumą.
-
-
