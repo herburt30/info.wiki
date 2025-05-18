@@ -1,3 +1,14 @@
+Pradinis kodas
+
+suma = 0
+for elem in skaiciai:
+    # suma = suma + elem * 100
+    suma += elem * 100
+
+print(suma)
+
+--------------------------------
+
 Tarkime, kad turime tokį sąrašą:
 skaiciai = [2, 4, 6]
 
