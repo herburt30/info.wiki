@@ -58,10 +58,10 @@ Galiausiai išveda bendrą sumą.
 -------------------------------
 Pradinis kodas
 
-suma = 0
-for elem in skaiciai[::2]:
-    # suma = suma + elem
-    suma += elem
+suma = 0 
+for elem in skaiciai[::2]: 
+    # suma = suma + elem 
+    suma += elem 
 
 print(suma)
 
