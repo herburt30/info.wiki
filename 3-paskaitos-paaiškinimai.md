@@ -1,8 +1,11 @@
 Pradinis kodas
 
 suma = 0
+
 for elem in skaiciai:
+
     # suma = suma + elem * 100
+
     suma += elem * 100
 
 print(suma)
@@ -59,8 +62,11 @@ Galiausiai išveda bendrą sumą.
 Pradinis kodas
 
 suma = 0 
+
 for elem in skaiciai[::2]: 
+
     # suma = suma + elem 
+
     suma += elem 
 
 print(suma)
