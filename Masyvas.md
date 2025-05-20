@@ -4,6 +4,6 @@ teams_list = list(("Baltimore Orioles", "New York Yankees", "Boston Red Sox", "T
 
 print(teams_list)
 
-# ['Baltimore Orioles', 'New York Yankees', 'Boston Red Sox', 'Tampa Rays']
+--- ['Baltimore Orioles', 'New York Yankees', 'Boston Red Sox', 'Tampa Rays']
 
  
