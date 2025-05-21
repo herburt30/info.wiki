@@ -126,13 +126,13 @@ Savarankiškas darbas
 
 •	Pakeisti antro kintamojo vardą į skaičių 30
 
-•	Išskleisti stulpeliu ir sužinoti, kurioje vietoje ir kokie yra skaičiai (pirmas metodas)
+•	Išskleisti stulpeliu ir sužinoti, kurioje vietoje ir kokie yra skaičiai
 
 •	Sudėti ir išvesti vidurkį
 
 •	Prilyginti masyvo vardą naujam masyvui 
 
-•	Išskleisti stulpeliu naują masyvą ir sužinoti, kurioje vietoje ir kokie yra skaičiai (pirmas metodas)
+•	Išskleisti stulpeliu naują masyvą ir sužinoti, kurioje vietoje ir kokie yra skaičiai
 
 •	atlikti su masyvo rezultatu sudėties, daugybos, pakėlimo laipsniu, sveikosios dalies ir procento veiksmus iš 3 naudojant operandų sutrumpinimus (in place operators) 
 
