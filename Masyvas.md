@@ -110,7 +110,7 @@ Savarankiškas darbas
 
 •	Pakeičiame BERŽAS, BAOBABAS ir BAMBUKAS iš teksto į kintamąjį. Suteikiame BERŽAS reikšmę - 1, BAOBABAS – 2 ir BAMBUKAS – 3
 
-•	Patikriname su Boolean logine funkcija, kad bent vienas atsakymas yra teisingas ir panaudojame inverterį 
+•	Patikriname su palyginimo operatoriais, kad bent vienas atsakymas yra teisingas ir panaudojame inverterį 
 
 •	Pakeičiame tekstą masyve į kintamųjų vardus ir priskiriame reikšmes
 
@@ -136,4 +136,4 @@ Savarankiškas darbas
 
 •	atlikti su masyvo rezultatu sudėties, daugybos, pakėlimo laipsniu, sveikosios dalies ir procento veiksmus iš 3 naudojant operandų sutrumpinimus (in place operators) 
 
-•	Pasirinktinai patikrinti kelis kintamuosius su Boolean ir gauti atsakymą, kad bent vienas atsakymas yra teisingas
+•	Pasirinktinai patikrinti kelis kintamuosius su palyginimo operaoriais ir gauti atsakymą, kad bent vienas atsakymas yra teisingas
