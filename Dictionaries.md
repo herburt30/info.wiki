@@ -1,18 +1,38 @@
-1. Sukuriame žodyną
+1. ŽODYNAS labai panašus į LIST, TUPLE ir SET.
 
-person_info = {
+2. ŽODYNAS susideda iš reikšmių, kurios neturi eiliškumo ir vienodumo. Jis neprasideda nuo nulinės reikšmės.
 
-    'name': 'Albert',
+3. Sukuriant ŽODYNAS sudaromos reikšmių poros. Pirmoji dalis vadinama raktu, antroji reikšmė.
 
-    'surname': 'Einstein',
+4. Raktas negali būti LIST, nes jis gali būti keičiamas.
 
-    'languages': ['German', 'Latin', 'Italian', 'English'],
+5. ŽODYNAS reikšmėms atskirti naudojami grafiniai skliaustai {} .
 
-    'occupation': {'role': 'Professor',
+6. Programuojame tuščią ŽODYNĄ
 
-                   'workplace': 'Uni of Berlin'}
+name_dict = {}
+
+7. Užpildome žodyną rankiniu būdu
+
+name_dict = {
+
+    "name": "Vardenis",
+
+    "surname": "Pavardenis",
+
+    "birthday": 1978-12-30,
+
+    "nationality": "Lithuanian",
+
+    "hobby": ['military history', "collection", "baseball"]
+
 }
 
-print(person_info) # išvedame atsakymą
 
-print(type(person_info)) # tikriname tipą
+print(name_dict)
+
+8. Ieškome duomenų pagal raktą
+
+search_name = name_dict['surname']
+
+print(search_name)
