@@ -165,5 +165,61 @@ while True:
 
         print('Neatspėjote')
 
-9. --- 
+IV. --- Modulio trumpinimas naudojant alias
+
+1. Galime suteikti modulio pavadinimui sutrumpa, kad išvengtume ilgesnių pavadinimų.
+
+import random as rn
+
+x = rn.randint(20, 25)
+y = rn.choice(["sausis", "vasaris", "kovas"])
+
+print(x, y)
+
+=> Apibendrinimas: naudoju alias, moduliui suteikiame sutrumpintą vardą, kurį vėliau visiems programoje.
+
+2. Galime ne tik importuoti specifines funkcijas, bet ir joms trumpesnius pavadinimus.
+
+import random as rnt
+
+from random import randint as rnt
+
+x = rnt(1, 10)
+
+print(x)
+
+=> Apibendrinimas: Alias ​​naudojimas suteikia galimybę labiau optimizuoti kodą ir naudoti trumpus, aiškius pavadinimus dažnai naudojamoms funkcijoms.
+
+3. Importuojant viską iš modulio, gauname prie visų jo funkcijų be pavadinimo, bet tai gali sukelti neaiškumų ir konfliktų.
+
+from random import *
+
+x = sample(["sausis", "vasaris", "kovas"], k=3)
+
+print(x)
+
+=> Apibendrinimas: Šis būdas nėra rekomenduojamas, nes sunku kontroliuoti, kurios funkcijos ar kintamieji buvo importuoti, ir tai gali sukelti nenumatytų problemų.
+
+V. Importai iš mūsų sukurto modulio
+
+Modulių kūrimas leidžia kurti atskirus failus su funkcijomis ir logika, kuriuos galima importuoti į kitus projektus ar failus. Tai suteikia didesnį kodo modularumą ir leidžia organizuoti programą efektyviau.
+
+=> Failas => Testas2.py
+
+x = ["sausis", "vasaris", "kovas"]
+
+=> Failas => Testas.py
+
+from Testas2 import *
+
+print(x)
+
+=> Rezultatas => ['sausis', 'vasaris', 'kovas']
+
+VI. Modulinės vizos importavimui
+
+Importuodami visą modulį, taško operatorių, kad pasiektume jo funkcijas ar kitas struktūras.
+
+
+
 
