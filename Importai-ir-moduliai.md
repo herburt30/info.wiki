@@ -123,4 +123,47 @@ print(random.random()) # 0.5385989597435976
 
 print(random.uniform(5, 15)) # 9.569913949720817
 
-7. --- 
+7. --- Programuojame randrange() method1 ... pirmas skaicius yra pradžia, antras skaičius pabaiga, trečias žingsnis
+
+for i in range(10):
+
+    print(random.randrange(0, 200, 5))
+
+!!! Game. --- Naudojant random metodą pasirenkama monetos aversas arba reversas
+
+pasirinkimas = {'Aversas': 0, 'Reversas': 0}
+
+moneta = list(pasirinkimas.keys())
+
+for i in range(10000):
+
+    pasirinkimas[random.choice(moneta)] += 1
+
+print('Aversas: ', pasirinkimas['Aversas'])
+
+print('Reversas: ', pasirinkimas['Reversas'])
+
+arba 
+
+!!! Game2 =>
+
+num = random.randint(1, 10)
+
+while True:
+
+    print('Įvedame savo pasirinktą skaičių: ')
+
+    num1 = int(input())
+
+    if num1 == num:
+
+        print('Atspėjote')
+
+        break
+
+    else:
+
+        print('Neatspėjote')
+
+9. --- 
+
