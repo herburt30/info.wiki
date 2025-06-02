@@ -61,4 +61,26 @@ rnd = random.choice(r1)
 
 print(rnd)
 
---- 
+IV. Specifinių funkcijų importavimas
+
+1. --- Galime importuoti tik tas funkcijas ar klases, kurios yra reikalingos, taip sumažinant kodą ir nereikalaudami naudoti taško operatoriaus.
+
+from random import randint, choice
+
+x = randint(1, 10)
+
+y = choice(["sausis", "vasaris", "kovas"])
+
+print("x")
+
+Apibendrinimas => Specifinių funkcijų importavimas leidžia tiesiogiai naudoti funkcijas be modulio pavadinimo, taip supaprastinant kodą.
+
+2. --- Metodas shuffle – tai funkcija iš Python standartinės bibliotekos random modulio, kuri atsitiktinai permaišo sąrašo elementų eiliškumą vietoje (in-place).
+
+masyvas =['list', '2nd_list', 4587, 2.3, False, 879, True]
+
+random.shuffle(masyvas)
+
+print(masyvas)
+
+3.
