@@ -83,4 +83,44 @@ random.shuffle(masyvas)
 
 print(masyvas)
 
-3.
+3. --- Programuojame Sample. „Sample“ metodas dažniausiai reiškia įvertinti, kuri atsitiktinai atrenka pavyzdžius. Pvz. Atrenka visus ketvertus
+
+masyvas2 = [1, 2, 3, 4, 5, 6, 7, 4, 8, 9]
+
+print(random.sample(masyvas2, 3)) # kiekvieną kartą atrenka atsitiktine tvarka skaičių, kurį nurodote
+
+print(random.sample(masyvas2, 15)) # Negali įvykdyti, nes masyve nėra tiek elementų
+
+4. --- Programuojame Shuffle metodu sąrašą iš skaičių
+
+list1 = [i for i in range(10)]
+
+random.shuffle(list1)
+
+print(list1)
+
+=> Palyginame Sample ir Shuffle metodus
+
+data = [1, 2, 3, 4, 5]
+
+random.shuffle(data)
+
+print(data)
+
+data = [1, 2, 3, 4, 5]
+
+subset = random.sample(data, 3)
+
+print(data)
+
+print(subset)
+
+5. --- random random funkcija generuoja skaičių nuo 0 iki 1
+
+print(random.random()) # 0.5385989597435976
+
+6. --- uniform funkcija generuoja nurodytą skaičių nuo pradžios iki pabaigos
+
+print(random.uniform(5, 15)) # 9.569913949720817
+
+7. --- 
