@@ -216,9 +216,7 @@ print(x)
 
 => Rezultatas => ['sausis', 'vasaris', 'kovas']
 
-VI. Modulinės vizos importavimui
-
-Importuodami visą modulį, taško operatorių, kad pasiektume jo funkcijas ar kitas struktūras.
+--- 
 
 
 
