@@ -328,6 +328,7 @@ print(res2)
 IX. Užduotis
 
 Užduoties aprašymas:
+
 Naudojant random modulį, sugeneruokite atsitiktinę datą per šių metų metus.
 
 Naudojant calendar modulį, nustatykite, kuri savaitės diena (pavyzdžiui, pirmadienis, antradienis ir t.t.) yra šią atsitiktinę datą.
@@ -340,15 +341,23 @@ import random
 import calendar
 
 metai = 2025
+
 menuo = random.randint(1, 12)
+
 menesio_diena = calendar.monthrange(metai, menuo)[1]
+
 diena = random.randint(1, menesio_diena)
+
 pasirinkimas = f"{metai}-{menuo:02d}-{diena:02d}"
+
 weekday = calendar.weekday(metai, menuo, diena)
+
 weekdays = ['Pirmadienis', 'Antradienis', 'Trečiadienis', 'Ketvirtadienis', 'Penktadienis', 'Šeštadienis', 'Sekmadienis']
+
 dienos_pavadinimas = weekdays[weekday]
 
 print(f"Sugeneruota data: {pasirinkimas}")
+
 print(f"Tai buvo: {dienos_pavadinimas}")
 
 --- Atsakymas
