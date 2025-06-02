@@ -172,6 +172,7 @@ IV. --- Modulio trumpinimas naudojant alias
 import random as rn
 
 x = rn.randint(20, 25)
+
 y = rn.choice(["sausis", "vasaris", "kovas"])
 
 print(x, y)
