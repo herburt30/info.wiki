@@ -325,11 +325,36 @@ print(res2)
 
 --- Apibendrinimas: Modulis, saugomas projekto folderyje, gali būti importuojamas nurodant jo kelią su taško operatoriumi. Tai suteikia prieigą prie visų funkcijų naudojant pilną modulio vardą.
 
-IX. Specifinių funkcijų importavimas iš folderio
+IX. Užduotis
 
-1. 
+Užduoties aprašymas:
+Naudojant random modulį, sugeneruokite atsitiktinę datą per šių metų metus.
 
+Naudojant calendar modulį, nustatykite, kuri savaitės diena (pavyzdžiui, pirmadienis, antradienis ir t.t.) yra šią atsitiktinę datą.
 
+Išveskite sugeneruotą datą ir savaitės dieną, kuriai ši data priklauso.
+
+--- Kodas
+
+import random
+import calendar
+
+metai = 2025
+menuo = random.randint(1, 12)
+menesio_diena = calendar.monthrange(metai, menuo)[1]
+diena = random.randint(1, menesio_diena)
+pasirinkimas = f"{metai}-{menuo:02d}-{diena:02d}"
+weekday = calendar.weekday(metai, menuo, diena)
+weekdays = ['Pirmadienis', 'Antradienis', 'Trečiadienis', 'Ketvirtadienis', 'Penktadienis', 'Šeštadienis', 'Sekmadienis']
+dienos_pavadinimas = weekdays[weekday]
+
+print(f"Sugeneruota data: {pasirinkimas}")
+print(f"Tai buvo: {dienos_pavadinimas}")
+
+--- Atsakymas
+
+Sugeneruota data: 2025-12-15
+Tai buvo: Pirmadienis
 
 
 
