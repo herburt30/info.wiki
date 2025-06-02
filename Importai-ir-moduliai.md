@@ -216,7 +216,118 @@ print(x)
 
 => Rezultatas => ['sausis', 'vasaris', 'kovas']
 
+VI. Visas modulio importavimas
+
+=> Importuodami visą modulį, naudojame taško operatorių, kad pasiektume jo funkcijas ar kitas struktūras.
+
+1. Pirmas failas => projektas.py
+
 --- 
+
+def dalink(a, b):
+
+    """Padalina a iš b."""
+
+    if b == 0:
+
+        return "Dalyba iš nulio negalima"
+
+    return a / b
+
+2. Antras failas => test.py
+
+--- 
+
+import projektas
+
+res = projektas.dalink(10, 7)
+
+print(res)
+
+Rezultatas => 1.4285714285714286
+
+=> Apibendrinimas: Visas modulio importavimas leidžia pasiekti visas jo funkcijas, bet kiekvieną kartą reikia naudoti modulio pavadinimą prieš funkciją.
+
+VII. Specifinių funkcijų importavimas
+
+1. Galime importuoti tik reikiamas funkcijas iš modulio, taip sumažinant kodą.
+
+1. Pirmas failas => projektas.py
+
+--- 
+
+def dalink(a, b):
+
+    """Padalina a iš b."""
+
+    if b == 0:
+
+        return "Dalyba iš nulio negalima"
+
+    return a / b
+
+
+def daugink(a, b):
+
+    """Padaugina a iš b."""
+
+    if b == 0:
+
+        return "Daugyba iš nulio negalima"
+
+    return a * b
+
+2. Antras failas => test.py
+
+--- 
+
+from projektas import dalink, daugink 
+
+res = projektas.dalink(10, 7)
+
+print(res)
+
+Rezultatas => 1.4285714285714286
+
+res2 = projektas.daugink(10, 7)
+
+print(res2)
+
+Rezultatas => 70
+
+--- Apibendrinimas: Specifinių funkcijų importavimas leidžia tiesiogiai naudoti funkcijas be modulio pavadinimo, kas supaprastina kodą.
+
+---> Užduotis => Sukuriame skirtingus failus su daugyba, atimtimi,  sudėtimi, pakėlimo laipsniu, likučiu ir sveikaja liekana <---
+
+VIII. Importai iš katalogo (folder)
+
+--- Importuodami modulį iš folderio, nurodome jo kelią per taško operatorių, kad pasiektume funkcijas.
+
+--- Sukuriame katalogą ir perkeliame failą - projektas.py
+
+1. Sutvarkome failą - test.py ir katalogo pavadinimui priskiriame kataloge esančio failo pavadinimą
+
+import katalogas.projektas
+
+res = katalogas.projektas.dalink(10, 4)
+
+print(res)
+
+res2 = katalogas.projektas.daugink(10, 5)
+
+print(res2)
+
+=> Rezultatas => 
+
+2.5
+50
+
+--- Apibendrinimas: Modulis, saugomas projekto folderyje, gali būti importuojamas nurodant jo kelią su taško operatoriumi. Tai suteikia prieigą prie visų funkcijų naudojant pilną modulio vardą.
+
+IX. Specifinių funkcijų importavimas iš folderio
+
+1. 
+
 
 
 
