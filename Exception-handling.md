@@ -30,6 +30,8 @@ ZeroDivisionError: division by zero
 
 """
 
+<<< Savarankiška užduotis >>> iš Exeption handling tasks => 1 task
+
 2. Programuojame išvestį, kuri neturi priskirtos reikšmės. Žinoma mes gauname NameError sintaksės klaidą
 
 Yankees = 1901
@@ -81,6 +83,7 @@ Rezultatas """
 Nėra reikšmių kintamiesiems
 
 """
+
 <<< Savarankiška užduotis 
 
 * Parašyti žodyną su pavadinimu => mlb_teams
