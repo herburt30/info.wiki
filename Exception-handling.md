@@ -1,16 +1,31 @@
 I. Exeption handling įvadas
 
-ImportError ... importuojamo failo klaida
+--- Exceptionsyra įvykiai, kurie sukeliami, kai programa vykdymo metu aptinka klaidą . Kai įvyksta klaida, galime apdoroti šias išimtis, kad išvengtume programos gedimų.
+--- Klaidų tvarkymas : vykdymo metu įvykus klaidoms, programa gali besąlygiškai nutraukti veiklą. Naudodami išimčių tvarkymą, galime apdoroti gedimų scenarijų ir išvengti programos nutraukimo.
+--- Kodo atskyrimas : klaidų apdorojimas gali padėti atskirti kodą, reikalingą klaidų apdorojimui, nuo pagrindinės logikos. Su klaidomis susijęs kodas gali būti patalpintas „išskyrus“ bloke, kuris jį atskiria nuo įprasto kodo, kuriame yra programos logika.
+--- Klaidų tipų grupavimas ir klaidų diferenciacija : tai gali padėti atskirti skirtingų tipų klaidas, su kuriomis susiduriama vykdymo metu. Galime turėti kelis „išskyrus“ blokus, kurių kiekvienas apdoroja konkretaus tipo klaidą. Žemiau esančiame straipsnyje pamatysime kelių „išskyrus“ blokų, skirtų skirtingų tipų klaidoms apdoroti, įgyvendinimą.
+--- Svarbu aiškiai atskirti, kas yra klaida „Python“ kalboje, nes jų yra dvi. Viena klaida vadinama sintaksės klaida arba analizavimo klaida. Tai įvyksta, kai mūsų programa analizuojama ir aptinka neteisingą sakinį kode. Tokio tipo klaidų negalima tvarkyti.
+--- klaidų tipai
 
-IndexError ... indeksuoto sąrašo su pertekline informacija klaida. Kodas užklausiamas daugiau nei yra suprogramuota duomenų
+* ImportError ... importuojamo failo klaida
+* IndexError ... indeksuoto sąrašo su pertekline informacija klaida. Kodas užklausiamas daugiau nei yra suprogramuota duomenų
+* NameError ... nežinomo kintamojo klaida
+* SyntaxError ... neteisingai parašytas kodas
+* TypeError ... failo tipo klaida
+* ValueError ... vertės ir reikšmės klaida
 
-NameError ... nežinomo kintamojo klaida
+Pavyzdys """
 
-SyntaxError ... neteisingai parašytas kodas
+print(Hello World)
 
-TypeError ... failo tipo klaida
+SyntaxError: invalid syntax
 
-ValueError ... vertės ir reikšmės klaida
+"""
+--- Kitas klaidos tipas, kurį galime pastebėti, yra Exception klaida. Šio tipo klaidos atsiranda, kai mūsų kodas yra sintaksiškai teisingas, bet programos vykdymo metu įvyko netikėtas įvykis. Jos nėra besąlygiškai kritinės ir gali būti ištaisytos vykdymo metu
+
+--- Išimtys būna try => except => else => finally
+
+
 
 II. Klaidos ir išimtys
 
