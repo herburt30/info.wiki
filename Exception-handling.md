@@ -17,12 +17,15 @@ II. Klaidos ir išimtys
 1. Negalima atlikti dalybos iš 0
 
 Yankees = 1901
+
 Dodgers = 0
+
 print(Yankees / Dodgers)
 
 Rezultatas """
 
 print(Yankees / Dodgers)
+
 ZeroDivisionError: division by zero
 
 """
@@ -31,7 +34,7 @@ ZeroDivisionError: division by zero
 
 Yankees = 1901
 
-# Dodgers = 0
+Dodgers = 0
 
 print(Yankees / Dodgers)
 
@@ -57,8 +60,224 @@ print(Yankees / Dodgers)
 SyntaxError: expected 'except' or 'finally' block
 
 """
+4. Programuojame except kodą ir nurodome, ką turi parodyti, kai bus identifikuota klaida
 
+Yankees = 1901
 
+Dodgers = 0
+
+Dodgers = 1883
+
+try:
+
+    print(Yankees / Dodgers)
+
+except:
+
+    print("Nėra reikšmių kintamiesiems")
+
+Rezultatas """
+
+Nėra reikšmių kintamiesiems
+
+"""
+<<< Savarankiška užduotis 
+
+* Parašyti žodyną su pavadinimu => mlb_teams
+* Iš komandų ir miestų sukurti raktus ir reikšmes. Raktas - komandos pavadinimas, reikšmė - komandos miestas. Komandos => New York Yankees, Los Angeles Dodgers, Boston Red Sox ir Chicago Cubs
+* Raktas turi būti įvedamas, kaip užklausa
+* Išvestis - komanda yra iš miesto
+* Žemiau pateikta programa turėtų paprašyti vartotojo įvesti mėgstamos Major League Baseball (MLB) komandos pavadinimą iš sąrašo ir išvesti žinutę, jei komanda egzistuoja. Tačiau jei įvedame nesančią komandą, tai gauname klaidą. Naudokite try ir except, kad ją identifikuotumėte ir apdorotumėte.
+* Užduoties tikslas - Apsaugoti programą nuo klaidos, kai vartotojas įveda neegzistuojančią komandą. Naudoti tik try ir except (be if ar in).
+
+>>>
+
+Išvesti pranešimą:
+
+Jei komanda rasta: „Komanda yra iš miesto: ...“
+
+Jei klaida: „Tokios komandos sąraše nėra.“
+
+Sprendimas
+
+"""
+
+mlb_teams = {
+
+    "Yankees": "New York",
+
+    "Dodgers": "Los Angeles",
+
+    "Red Sox": "Boston",
+
+    "Cubs": "Chicago"
+
+}
+
+team = input("Įveskite savo mėgstamos MLB komandos pavadinimą: ")
+
+try:
+
+    print("Komanda yra iš miesto:", mlb_teams[team])
+
+except KeyError:
+
+    print("Tokios komandos sąraše nėra.")
+
+"""
+
+5. Programuojame except kodą, kuriame nurodome, kad reikia išvengti NameError klaidos ir gauname atsakymą, kad klaida ignoruojama
+
+Yankees = 1901
+
+try:
+    print(NewYork)
+except NameError:
+    print("Nėra tokio kintamojo")
+except:
+    print("Klaida identifikuota, bet pasitikrinkite kintamuosius")
+
+Rezultatas
+
+"""
+
+Nėra tokio kintamojo
+
+"""
+
+--- Pastaba. Tą patį galima daryti ir su kitomis klaidomis
+
+6. Programuojame except kodą, kuriame nurodome, kad reikia išvengti SyntaxError ir ValueError klaidų ir gauname atsakymą, kad yra kodo klaida
+
+team_name = "Dodgers"
+
+try:
+
+    year = int(team_name)  
+
+except NameError:
+
+    print("Nėra tokio kintamojo")
+
+except ValueError:
+
+    print("Nėra tokios reikšmės")
+
+except:
+
+    print("Klaida identifikuota, bet pasitikrinkite kintamuosius ir reikšmes")
+
+7. Apjungiame išimčių taisykles su sąlyga else
+
+Dodgers = 1883
+
+Yankees = 1901 #
+
+try:
+
+    print(Dodgers, Yankees)
+
+except:
+
+    print("Nėra tokio kintamojo")
+
+else:
+
+    print("Klaida ištaisyta, programuojame toliau")
+
+Rezultatas 
+
+"""
+
+1883 1901
+
+Klaida ištaisyta, programuojame toliau
+
+"""
+
+8. Norint įgyvendinti kodus, neskaitant klaidų, naudojame finally komandą. finally kodas rašomas po try ir except kodų. Finally kodas visada veikia po komandos try kodo atlikimo ir tikėtina po except kodo  
+
+Dodgers = 1883
+
+try:
+
+    print(Dodgers, Yankees)
+
+except NameError:
+
+    print("Nėra tokio kintamojo")
+
+else:
+
+    print("Klaida ištaisyta, programuojame toliau")
+
+finally:
+
+    print("Programa baigė darbą – finally visada vykdomas")
+
+--- Paaiškinimas:
+
+* Kadangi Yankees nėra apibrėžtas, įvyks NameError, todėl įvykdys except NameError ir išves - nėra tokio kintamojo
+* else NEBUS vykdomas, nes įvyko klaida
+* finally bus vykdomas visada ir išves - Programa baigė darbą
+
+--- Teisingas kodas:
+
+Dodgers = 1883
+
+Yankees = 1903
+
+try:
+
+    print(Dodgers, Yankees)
+
+except NameError:
+
+    print("Nėra tokio kintamojo")
+
+else:
+
+    print("Klaida ištaisyta, programuojame toliau")
+
+finally:
+
+    print("Programa baigė darbą")
+
+Rezultatas """
+
+1883 1903
+
+Klaida ištaisyta, programuojame toliau
+
+Programa baigė darbą
+
+"""
+
+9. Norint įgyvendinti kodus, neskaitant klaidų, naudojame finally komandą. finally kodas rašomas po try ir except kodų. Finally kodas visada veikia po komandos try kodo atlikimo ir tikėtina po except kodo
+
+Number = 1
+
+Number2 = 0
+
+try:
+
+    print(Number / Number2)
+
+except:
+
+    print("Taisome reikšmę")
+
+try:
+
+    print(Number2 / Number3)
+
+except:
+
+    print("Taisome sintaksę")
+
+finally:
+
+    print("Testavimo pabaiga")
 
 
 
