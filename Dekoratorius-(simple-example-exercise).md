@@ -3,7 +3,7 @@
 Sprendimas
 -------------------------------------------------
 
-# Dekoratorius
+* Dekoratorius
 
 def zaidejo_info(func):
 
@@ -15,7 +15,7 @@ def zaidejo_info(func):
 
     return info
 
-# Funkcija, kuri bus dekoruota
+* Funkcija, kuri bus dekoruota
 
 @zaidejo_info
 
@@ -23,7 +23,7 @@ def parodyti_statistika(vardas, taskai, kamuoliai):
 
     print(f"{vardas}: {taskai} taškai, {kamuoliai} atkovoti kamuoliai")
 
-# Funkcijos iškvietimas
+* Funkcijos iškvietimas
 
 parodyti_statistika("Margiris Normantas", 18, 12)
 
