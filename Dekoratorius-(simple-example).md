@@ -74,3 +74,23 @@ def test(value):
 print("name and surname")            # iš dekoratoriaus
 
 func(value)                          # čia `func` – tai originalus `test`
+
+* Tai reiškia, kad išvedimas bus toks => 
+
+name and surname
+
+Testuojame reikšmę 
+
+ Tekste yra skaičius
+
+-------------------------------------------
+
+5. Apibendrinimas
+
+* @decFunc apgaubia test funkciją
+
+* Kiekvieną kartą kviečiant test(), iš pradžių vyksta dekoratoriaus logika
+
+* Tik tada vykdoma originali test funkcija
+
+
