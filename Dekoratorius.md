@@ -51,3 +51,26 @@ def decFunc(func):
 
 * Ji grąžina naują funkciją – nameFunc
 
+--------------------------------------------
+
+3. @decFunc dekoratorius
+
+@decFunc
+
+def test(value):
+
+    print(f"Testuojame reikšmę {value}")
+
+* Šitas @decFunc prilygsta šitam => test = decFunc(test)
+
+* Tai reiškia, kad kai vėliau iškviesi test("kažkas"), tu iš tikrųjų kvieti nameFunc, nebe originalų test
+
+------------------------------------------
+
+4. Kai kviečiame test(...), vyksta:
+
+* test("\n Tekste yra skaičius") => test dabar yra nameFunc, todėl įvyksta:
+
+print("name and surname")            # iš dekoratoriaus
+
+func(value)                          # čia `func` – tai originalus `test`
