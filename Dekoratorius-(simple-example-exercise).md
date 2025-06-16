@@ -1,3 +1,4 @@
+Užduotis Nr. 1. Parašyk dekoratorių, kuris, prieš iškviesdamas funkciją apie žaidėją, atspausdins pranešimą „Žaidėjo statistika“. Panaudok šį dekoratorių funkcijai, kuri atspausdina žaidėjo vardą, taškus ir atkovotus kamuolius.
 
 --------------------------------------------------
 Sprendimas
