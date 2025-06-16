@@ -18,7 +18,7 @@ def rungtyniu_apzvalga(funkcija):
 
     return apvalkalas
 
-# Funkcija, kuri grąžina įvarčių skaičių (pvz., 1 įvartis kas 5 atakas)
+* Funkcija, kuri grąžina įvarčių skaičių (pvz., 1 įvartis kas 5 atakas)
 
 @rungtyniu_apzvalga
 
