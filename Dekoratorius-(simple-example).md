@@ -1,3 +1,5 @@
+==>>> Paprastas dekoratoriaus pavyzdys <<<==
+
 def decFunc(func):
 
     def nameFunc(value):
