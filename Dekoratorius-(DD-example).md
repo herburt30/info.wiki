@@ -1,5 +1,5 @@
-Pavyzdys
-----------------------------------------------
+=>>> Pavyzdys iš DD <<<==
+
 def registratorius(funkcija):
 
     def apvalkalas(argumentas):
